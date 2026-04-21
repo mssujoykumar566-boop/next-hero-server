@@ -1,0 +1,51 @@
+
+  [
+    {
+      "id": 1,
+      "title": "Learn React Basics",
+      "description": "Study components, props, and state",
+      "status": "pending",
+      "priority": "high",
+      "dueDate": "2026-04-25"
+    },
+    {
+      "id": 2,
+      "title": "Build Todo App",
+      "description": "Create a CRUD app using React",
+      "status": "in-progress",
+      "priority": "medium",
+      "dueDate": "2026-04-28"
+    },
+    {
+      "id": 3,
+      "title": "Learn Next.js",
+      "description": "Understand SSR, SSG, ISR concepts",
+      "status": "pending",
+      "priority": "high",
+      "dueDate": "2026-05-02"
+    },
+    {
+      "id": 4,
+      "title": "Practice JavaScript",
+      "description": "Solve 10 problems daily",
+      "status": "completed",
+      "priority": "low",
+      "dueDate": "2026-04-20"
+    },
+    {
+      "id": 5,
+      "title": "Setup Backend",
+      "description": "Install json-server and create API",
+      "status": "in-progress",
+      "priority": "medium",
+      "dueDate": "2026-04-23"
+    },
+    {
+      "id": 6,
+      "title": "UI Design",
+      "description": "Design app layout with Tailwind CSS",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2026-04-30"
+    }
+  ]
